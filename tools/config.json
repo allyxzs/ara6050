@@ -1,0 +1,33 @@
+{
+ "n": 6050,
+ "name": "Safety & Lighting Curator",
+ "function": "Organizer for an attentive neighbors network",
+ "palette": "#ffd6a5",
+ "layout": "rows",
+ "port": 60500,
+ "defaults": [
+  88.0,
+  22.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  66.0,
+  6.6,
+  42.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (lighting points and routes)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V44 M60 44 q0-18 22-18\" fill=\"none\" stroke=\"#ffd6a5\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"34\" r=\"10\" fill=\"none\" stroke=\"#ffd6a5\" stroke-width=\"6\"/><path d=\"M40 104 h40 M78 58 l-8 10 M92 60 l-2 12 M102 50 l-10 6\" stroke=\"#ffd6a5\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
