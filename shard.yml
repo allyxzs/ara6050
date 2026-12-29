@@ -1,0 +1,10 @@
+name: ara6050
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Safety & Lighting Curator — Organizer for an attentive neighbors network (ARA 6050, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6050:
+    main: src/main.cr
